@@ -3,9 +3,9 @@
 欢迎来到我的自动化测试学习仓库！
 
 ## 🛠️ 技术栈
-- **编程语言**：Python 3.12
+- **编程语言**： Python 3.12
 - **接口测试**：Requests, Postman (了解)
-- **自动化框架**：Pytest, 数据驱动 (Parametrize)
+- **自动化框架**： Pytest, 数据驱动 (Parametrize)
 - **测试报告**：Allure Report
 - **缺陷管理 & 测试设计**：禅道, XMind
 - **版本控制**：Git, GitHub
