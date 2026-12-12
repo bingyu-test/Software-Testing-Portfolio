@@ -1,5 +1,3 @@
-# Software-Testing-Portfolio
-# 软件测试学习记录
 
 ## 第2周：Python基础与Requests接口实战
 
