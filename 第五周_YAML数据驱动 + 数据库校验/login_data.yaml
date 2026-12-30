@@ -1,0 +1,25 @@
+- case_name: 正常登录_正确账号密码
+  username: emilys
+  password: emilyspass
+  expected_status: 200
+
+- case_name: 密码错误
+  username: emilys
+  password: wrongpass
+  expected_status: 400
+
+- case_name: 账号不存在
+  username: noboby_xyz
+  password: "123456"
+  expected_status: 400
+
+- case_name: 账号为空
+  username: ""
+  password: emilyspass
+  expected_status: 400
+
+- case_name: 密码为空
+  username: emilys
+  password: ""
+  expected_status: 400
+
